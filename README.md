@@ -39,15 +39,6 @@ Hey, I'm **fluxx**. Independent developer building low-overhead systems tools, g
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">> <a href="https://github.com/Flux-x/game-net-tool">game-net-tool</a></h3>
-      <p>Multi-threaded TCP network diagnostic, latency probing, and socket benchmark tool for game servers.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=c%2B%2B" />
-        <img src="https://img.shields.io/badge/Socket-Winsock2-0078D6?style=flat-square" />
-        <img src="https://img.shields.io/badge/Threading-Multi--Thread-orange?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="left">> <a href="https://github.com/Flux-x/VirtualPiano-Auto-Player">VirtualPiano-Auto-Player</a></h3>
       <p>AutoHotkey sheet music player with microsecond timing accuracy, humanized velocity, and OBS stream-safe overlay.</p>
       <p>
@@ -56,6 +47,7 @@ Hey, I'm **fluxx**. Independent developer building low-overhead systems tools, g
         <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" />
       </p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
