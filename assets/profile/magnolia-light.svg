@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="144" viewBox="0 0 920 144"><title>Magnolia Firewall architecture</title><desc>Three labeled blocks: XDP packet ingress, nftables policy, and the Dear ImGui operator view.</desc>
+<rect x="1" y="1" width="918" height="142" rx="16" fill="#F6F8FA" stroke="#C7D3DE" stroke-width="2"/>
+<path d="M285 72h56m242 0h56" stroke="#A92354" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="33" y="25" width="258" height="93" rx="12" fill="#FFFFFF" stroke="#C7D3DE" stroke-width="1.5"/>
+<rect x="49" y="43" width="39" height="32" rx="7" fill="#EAF1F8" stroke="#A92354" stroke-width="1"/>
+<text x="68" y="64" fill="#A92354" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" font-weight="700" font-size="14">01</text>
+<text x="102" y="63" fill="#182635" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="22">eBPF / XDP</text>
+<text x="102" y="88" fill="#475B70" font-family="Segoe UI, Arial, sans-serif" font-size="16">Packet ingress</text><rect x="331" y="25" width="258" height="93" rx="12" fill="#FFFFFF" stroke="#C7D3DE" stroke-width="1.5"/>
+<rect x="347" y="43" width="39" height="32" rx="7" fill="#EAF1F8" stroke="#0969DA" stroke-width="1"/>
+<text x="366" y="64" fill="#0969DA" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" font-weight="700" font-size="14">02</text>
+<text x="400" y="63" fill="#182635" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="22">nftables</text>
+<text x="400" y="88" fill="#475B70" font-family="Segoe UI, Arial, sans-serif" font-size="16">Host policy</text><rect x="629" y="25" width="258" height="93" rx="12" fill="#FFFFFF" stroke="#C7D3DE" stroke-width="1.5"/>
+<rect x="645" y="43" width="39" height="32" rx="7" fill="#EAF1F8" stroke="#0969DA" stroke-width="1"/>
+<text x="664" y="64" fill="#0969DA" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" font-weight="700" font-size="14">03</text>
+<text x="698" y="63" fill="#182635" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="22">Dear ImGui</text>
+<text x="698" y="88" fill="#475B70" font-family="Segoe UI, Arial, sans-serif" font-size="16">Operator view</text>
+</svg>
